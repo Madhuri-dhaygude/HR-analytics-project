@@ -2,7 +2,7 @@
 
 > **Transforming raw employee data into actionable workforce insights using Power BI**
 
-![HR Analytics Dashboard](dashboard_preview.png)
+![HR Analytics Dashboard](https://github.com/Madhuri-dhaygude/HR-analytics-project/blob/main/Screenshot%202026-05-21%20132020.png)
 
 ---
 
@@ -93,7 +93,7 @@ Organizations struggle with high employee turnover without understanding the roo
 
 ## 🖼️ Dashboard Preview
 
-![HR Analytics Dashboard Preview](dashboard_preview.png)
+![HR Analytics Dashboard Preview](https://github.com/Madhuri-dhaygude/HR-analytics-project/blob/main/Screenshot%202026-05-21%20132020.png)
 
 > *Interactive dashboard with department-level filter slicer. Built in Power BI Desktop.*
 
@@ -126,7 +126,7 @@ hr-analytics-dashboard/
 
 If you found this project helpful or have feedback, feel free to connect!
 
-- 💼 [LinkedIn](#) *(add your LinkedIn URL)*
+- 💼 [LinkedIn](#) *(https://www.linkedin.com/in/madhuri-dhaygude-5702a1312)*
 - 🐙 [https://github.com/Madhuri-dhaygude/HR-analytics-project]
 
 ---
